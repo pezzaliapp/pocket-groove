@@ -1,5 +1,5 @@
 /* Pocket Groove PWA Service Worker */
-const CACHE_VERSION = "pocket-groove-v1";
+const CACHE_VERSION = "pocket-groove-v2";
 const APP_SHELL = [
   "/pocket-groove/",
   "/pocket-groove/index.html",
